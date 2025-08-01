@@ -1,0 +1,36 @@
+{
+  "featured": {
+    "title": "Novo Álbum: 'Horizontes'",
+    "description": "Um projeto intimista que explora temas de crescimento pessoal e descoberta. Gravado em estúdios do Rio de Janeiro com produção de renomados músicos brasileiros.",
+    "releaseDate": "2024-03-15",
+    "type": "Álbum",
+    "status": "Em breve",
+    "preOrderLink": "#"
+  },
+  "events": [
+    {
+      "title": "Show de Lançamento - Horizontes",
+      "date": "2024-03-20",
+      "venue": "Teatro Municipal de São Paulo",
+      "city": "São Paulo, SP",
+      "ticketsLink": "#",
+      "status": "Ingressos disponíveis"
+    },
+    {
+      "title": "Festival de Inverno",
+      "date": "2024-07-12",
+      "venue": "Parque Villa-Lobos",
+      "city": "São Paulo, SP",
+      "ticketsLink": "#",
+      "status": "Em breve"
+    },
+    {
+      "title": "Turnê Nacional 2024",
+      "date": "2024-08-01",
+      "venue": "Várias cidades",
+      "city": "Brasil",
+      "ticketsLink": "#",
+      "status": "Datas em breve"
+    }
+  ]
+}

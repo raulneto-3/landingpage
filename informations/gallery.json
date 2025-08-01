@@ -1,0 +1,40 @@
+{
+  "performances": [
+    {
+      "title": "Rock in Rio 2023",
+      "description": "Performance no Palco Mundo",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-09-15"
+    },
+    {
+      "title": "Festival de Verão",
+      "description": "Show intimista no pôr do sol",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-12-10"
+    },
+    {
+      "title": "Estúdio Sessions",
+      "description": "Gravação do álbum 'Caminhos'",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-05-20"
+    },
+    {
+      "title": "Teatro Municipal",
+      "description": "Concerto solo especial",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-11-08"
+    },
+    {
+      "title": "Festival Indie",
+      "description": "Colaboração com outros artistas",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-08-25"
+    },
+    {
+      "title": "Acústico MTV",
+      "description": "Versões especiais dos maiores hits",
+      "image": "/placeholder.svg?height=400&width=600",
+      "date": "2023-10-12"
+    }
+  ]
+}

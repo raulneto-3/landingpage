@@ -1,0 +1,39 @@
+{
+  "platforms": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/sofiamelodiaoficial",
+      "icon": "instagram",
+      "followers": "125K"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://spotify.com/artist/sofiamelodiaoficial",
+      "icon": "music",
+      "followers": "89K"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/@sofiamelodiaoficial",
+      "icon": "youtube",
+      "followers": "67K"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://tiktok.com/@sofiamelodiaoficial",
+      "icon": "video",
+      "followers": "203K"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/sofiamelodiaoficial",
+      "icon": "facebook",
+      "followers": "45K"
+    }
+  ],
+  "contact": {
+    "email": "contato@sofiamelodiaoficial.com",
+    "phone": "+55 11 99999-9999",
+    "manager": "contato@empresariamusical.com"
+  }
+}
